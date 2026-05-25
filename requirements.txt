@@ -1,0 +1,11 @@
+alembic
+ddgs
+fastapi
+openai
+pydantic
+pydantic-settings
+python-dotenv
+scalar-fastapi
+sqlmodel
+uvicorn
+taviliy

@@ -1,0 +1,17 @@
+[project]
+name = "simple-ai-agents-boilerplate"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.18.4",
+    "ddgs>=9.14.4",
+    "fastapi>=0.136.1",
+    "openai>=2.38.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
+    "python-dotenv>=1.2.2",
+    "scalar-fastapi>=1.8.2",
+    "sqlmodel>=0.0.38",
+    "tavily>=1.1.0",
+    "uvicorn>=0.47.0",
+]
